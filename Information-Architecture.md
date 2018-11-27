@@ -54,11 +54,11 @@ Note - could optionally include the intakers name
 16. Notes
 
 ## Info Needed for Reporting
-- # of people seen
-- # of people at each status in the process
-- # of intakes
-- # of clinics 
-- # of citations sent to court
-- # of citations dismissed
-- # of participants who worked with service providers 
+- Number of people seen
+- Number of people at each status in the process
+- Number of intakes
+- Number of clinics 
+- Number of citations sent to court
+- Number of citations dismissed
+- Number of participants who worked with service providers 
 - What services people did and how many did each (broken down by service provider or activity. i.e. HepA vaccine- 45 people)
