@@ -1,0 +1,64 @@
+_From our design sprint session on 11/26/18_
+
+## Form needs to include:
+(All fields required except if marked optional)
+* Clinic attended (text input - possibly pre-populated)
+* First Name/Middle Name/Last Name (text input)
+* AKAs (text input)
+* Driver's License (text input)
+* Date of Birth (text or date input)
+* Phone Number (phone number input) - optional
+* Email Address (email input) - optional
+* Age (radio)
+* Ethnicity (radio)
+* Race (radio)
+* Gender (radio)
+* Income source (radio)
+* Income amount per month (radio)
+* Family status (radio)
+* Housing status (radio)
+* If homeless, are they chronically homeless? (yes/no)
+* Veteran status (radio)
+* Is there an urgent rush? (yes/no)
+
+Note - could optionally include the intakers name
+
+## Profile
+1. First Middle Last (possibly last name first)
+2. Driver's License
+3. Date of Birth
+4. AKAs
+5. Process Status
+- New
+- Obligation form completed
+- Waiting for background check
+- Attorney review
+- Sent to court
+- Received from court
+- Sent to participant
+- Closed - Complete
+- Closed - No obligation form
+- Closed - Warrant
+- Closed - No tickets
+* NOTE timestamp should appear or a visible progress history should be available
+7. Citation number
+8. Court code
+9. Violation number 
+10. Citation status
+* NOTE - We need an easy way to allow for adding rows of citations. There can also be multiple violations per citation number.
+11. Phone number
+12. Email address
+13. Clinic attended
+14. Date input into system (could be part of the progress history)
+15. Services they completed (dropdown)
+16. Notes
+
+## Info Needed for Reporting
+- # of people seen
+- # of people at each status in the process
+- # of intakes
+- # of clinics 
+- # of citations sent to court
+- # of citations dismissed
+- # of participants who worked with service providers 
+- What services people did and how many did each (broken down by service provider or activity. i.e. HepA vaccine- 45 people)
