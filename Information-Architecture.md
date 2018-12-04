@@ -21,7 +21,25 @@ _From our design sprint session on 11/26/18_
 * Veteran status (radio)
 * Is there an urgent rush? (yes/no)
 
+Agreement to the following _12/3/18 addition start_
+* Homeless Eligibility (checkbox) 
+* Voluntary Participation (checkbox) 
+* ConnectDay Obligations (checkbox) 
+* Infractions are Eligible (checkbox)
+* Misdemeanor/Felony are not Eligible (checkbox)
+* Active Warrants will Block (checkbox)
+* Long Wait Warning (checkbox)
+* Not a Court Form (checkbox)
+* Permission to Followup (checkbox)
+* Status / Questions (checkbox)
+* Abide by Program (checkbox)
+
+Participants will need to electronically sign via:
+- Checkbox for Signature (checkbox)
+- Typed Name for Signature (text field) _12/3/18 addition end_
+
 Note - could optionally include the intakers name
+Note - could optionally include "Why are you applying to clear your record?" _12/3/18 addition_
 
 ## Profile
 1. First Middle Last (possibly last name first)
