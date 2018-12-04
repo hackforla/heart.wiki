@@ -1,6 +1,6 @@
 _From our design sprint session on 11/26/18_
 
-## Form needs to include:
+## Intake Form needs to include:
 (All fields required except if marked optional)
 * Clinic attended (text input - possibly pre-populated)
 * First Name/Middle Name/Last Name (text input)
