@@ -21,7 +21,7 @@ _From our design sprint session on 11/26/18_
 * Veteran status (radio)
 * Is there an urgent rush? (yes/no)
 
-Agreement to the following -_12/3/18 addition start_
+Agreement to the following -_**12/3/18 addition start**_
 * Homeless Eligibility (checkbox) 
 * Voluntary Participation (checkbox) 
 * ConnectDay Obligations (checkbox) 
@@ -36,11 +36,12 @@ Agreement to the following -_12/3/18 addition start_
 
 Participants will need to electronically sign via:
 - Checkbox for Signature (checkbox)
-- Typed Name for Signature (text field) -_12/3/18 addition end_
+- Typed Name for Signature (text field) 
+- Timestamp -_**12/3/18 addition end**_
 
 Note 
 - could optionally include the intakers name
-- could optionally include "Why are you applying to clear your record?" -_12/3/18 addition_
+- could optionally include "Why are you applying to clear your record?" like 'Clear My Record' -_**12/3/18 addition**_
 
 ## Profile
 1. First Middle Last (possibly last name first)
