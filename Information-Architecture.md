@@ -13,6 +13,7 @@ _From our design sprint session on 11/26/18_
 * Date of Birth (text or date input)
 * Phone Number (phone number input) - optional
 * Email Address (email input) - optional
+* Mailing Address (text input) - optional
 * Age (radio)
 * Ethnicity (radio)
 * Race (radio)
