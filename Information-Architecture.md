@@ -1,5 +1,5 @@
 Site Map (as of 12/10/18)
-![Site map](https://github.com/hackforla/heart/blob/master/Image%20from%20iOS%20(4).jpg)
+![Site map](https://github.com/hackforla/heart/blob/master/design/infoarchitecture.jpg?raw=true)
 
 
 _From our design sprint session on 11/26/18_
