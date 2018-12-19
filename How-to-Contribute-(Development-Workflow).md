@@ -4,7 +4,7 @@ Contributors will ...
 1. Create a new branch
 2. Work in their own branch
 3. When ready, open a pull request
-4. Each pull request should be reviewed by 2 or more people. 
+4. Each pull request should be reviewed by ideally 2 people, 1 if it's small. 
 5. Approvers should sanity check and actually run the code. We will all be kind and constructive.
 
 Normally we'll try to merge branches at hack night.
