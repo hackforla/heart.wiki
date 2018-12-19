@@ -6,7 +6,10 @@ Contributors will ...
 3. When ready, open a pull request
 4. Each pull request should be reviewed by 2 or more people. 
 5. Approvers should sanity check and actually run the code. We will all be kind and constructive.
-6. We'll merge branches into master at hack night 
+
+Normally we'll try to merge branches at hack night.
+
+**But during the holidays, we'll merge after enough folks have reviewed.**
 
 - Branches should only contain work for 1 issue at a time. 
 - More than one person can try working on an issue (for now).
