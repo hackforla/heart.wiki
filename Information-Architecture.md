@@ -1,4 +1,6 @@
 Site Map (as of 12/10/18)
+![Site map](https://github.com/hackforla/heart/blob/master/design/sitemap.png)
+
 ![Site map](https://github.com/hackforla/heart/blob/master/design/infoarchitecture.jpg?raw=true)
 
 
