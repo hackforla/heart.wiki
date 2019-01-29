@@ -7,7 +7,7 @@
 To check your ports, try:
 `netstat -a -b`
 
-If it doesn't list any of the ports for Heart development, you may need to add the following ports into your firewall.
+If it doesn't list any of the ports for Heart development, you may need to add the following ports into your firewall. See instructions [here](http://geekswithblogs.net/AskPaula/archive/2017/06/27/how-do-i-open-a-port-in-windows-10-refused.aspx)
 ```
 3000 //client
 4000 //API
