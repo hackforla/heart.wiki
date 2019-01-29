@@ -18,3 +18,4 @@ Once they have completed the intake form, they are encouraged to visit and engag
 After each 'connect day' event, the team brings the intake forms and related paperwork to the office where details will be checked against existing criminal justice databases to identify qualifying violations. Once they have identified those violations, HEART will file a motion with the Los Angeles Superior Court, requesting a dismissal and/or suspension of fines, and a recall of associated warrants. Participants can then be notified of the outcome for their violations. 
 
 ## HEART x Hack for LA - project history
+The project began through outreach from Hack for LA's homelessness group. After discussion with the HEART team about 
