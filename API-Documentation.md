@@ -1,1 +1,1 @@
-[Swagger](https://app.swaggerhub.com/apis-docs/mitchellandrews/Heart/1.0.1)
+[Swagger](https://app.swaggerhub.com/apis-docs/mitchellandrews/Heart/1.0.2)
