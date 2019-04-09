@@ -1,1 +1,3 @@
+This is the original schema. There have been changes since this was created...
+
 ![Original Schema](https://user-images.githubusercontent.com/24597878/50810247-6f7b9600-12bd-11e9-8d34-95f23527f239.png)
