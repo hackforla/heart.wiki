@@ -60,6 +60,9 @@ Note
 - Obligation form completed
 - Waiting for background check
 - Attorney review
+- Ready for Export
+- Exported (Can only be assigned after the user exports cases to .csv)
+- Ready to sent to court
 - Sent to court
 - Received from court
 - Sent to participant
