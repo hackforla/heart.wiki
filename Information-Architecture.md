@@ -26,7 +26,7 @@ _From our design sprint session on 11/26/18_
 * Housing status (radio)
 * If homeless, are they chronically homeless? (yes/no)
 * Veteran status (radio)
-* Is there an urgent rush? (yes/no)
+* 🔥🔥🔥 Is there an urgent rush? (yes/no)
 
 Agreement to the following -_**12/3/18 addition start**_
 * Homeless Eligibility (checkbox) 
