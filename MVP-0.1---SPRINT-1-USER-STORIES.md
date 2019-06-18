@@ -34,6 +34,6 @@ _(completed)_
 4. As a user, I am able to review and change the case status of an individual participant on their profile page so I can keep track of what stage their case is at. 
 5. As a user, I am able to record which background checks have been done for an individual participant, so their profile page can reflect the information. 
 6. As a user, I want to be able to select information on an individual participant’s page so I can assign the case to a specific team member. 
-
+7. As a user, I want to be able to see urgent cases, so that we can process those cases first.
 
 
