@@ -11,10 +11,11 @@ _From our design sprint session on 11/26/18_
 * Clinic attended (text input - possibly pre-populated)
 * First Name/Middle Name/Last Name (text input)
 * AKAs (text input)
-* Driver's License (text input)
+* Driver's License/ID (text input)
 * Date of Birth (text or date input)
 * Phone Number (phone number input) - optional
 * Email Address (email input) - optional
+* Add Secondary contact (name, email & phone) - optional
 * Mailing Address (text input) - optional
 * Age (radio)
 * Ethnicity (radio)
@@ -22,11 +23,13 @@ _From our design sprint session on 11/26/18_
 * Gender (radio)
 * Income source (radio)
 * Income amount per month (radio)
-* Family status (radio)
+* Family status (radio) (remove "Former Foster Care" and "Transitional Age Youth")
 * Housing status (radio)
-* If homeless, are they chronically homeless? (yes/no)
+* If homeless, are they chronically homeless? (yes/no) (remove "Maybe" option)
 * Veteran status (radio)
+* Referral Source (checkbox?radio?, add DPSS as an option)
 * 🔥🔥🔥 Is there an urgent rush? (yes/no)
+
 
 Agreement to the following -_**12/3/18 addition start**_
 * Homeless Eligibility (checkbox) 
