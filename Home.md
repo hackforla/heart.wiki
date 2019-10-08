@@ -16,3 +16,4 @@ Getting set up
 Project Management
 * [User Stories - MVP 0.1](https://github.com/hackforla/heart/wiki/MVP-0.1---SPRINT-1-USER-STORIES)
 * [MVP 0.1 Presentation - Questions for client](https://github.com/hackforla/heart/wiki/Questions-for-Gina---team---8.26.19) 
+* [MVP 0.1 Presentation - Meeting Notes](https://docs.google.com/document/d/1jcZlZebMWC6qVH_tLWnnx0bTK0s8mUDjK7W4XkAmnG0/edit?usp=sharing)
