@@ -1,7 +1,8 @@
 # Docker / Heart
 
+## Download [Docker for Windows](https://docs.docker.com/docker-for-windows/)
 
-## Download [Docker Toolbox for Windows](https://docs.docker.com/toolbox/toolbox_install_windows/).
+You'll need Windows Professional. Windows Home only supports [Docker Toolbox for Windows](https://docs.docker.com/toolbox/toolbox_install_windows/), which isn't compatible with Heart.
 
 ## Use correct ports
 To check your ports, try:
