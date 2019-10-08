@@ -1,6 +1,4 @@
-# Welcome to the HEART wiki!
-
-Table of Contents
+Here are a few useful links (some are to pages here, some are to external google files) to get to know the project better! Feel free to look around... 
 
 Project Information + Design 
 * [Project Overview](https://github.com/hackforla/heart/wiki/Project-Heart-Overview---Onboarding)
