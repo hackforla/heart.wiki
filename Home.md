@@ -6,6 +6,7 @@ Project Information + Design
 * [Project Overview](https://github.com/hackforla/heart/wiki/Project-Heart-Overview---Onboarding)
 * [Information Architecture](https://github.com/hackforla/heart/wiki/Information-Architecture)
 * [Database Schema](https://github.com/hackforla/heart/wiki/Database-Schema)
+* [Mail Merge Template Spreadsheet](https://drive.google.com/file/d/0B-h67TexjaxMRk9qc2xxNUQzV0dfandEZi1oSWxGcUo4M1Vz/view?usp=sharing)
 
 
 Getting set up
