@@ -1,3 +1,5 @@
+Welcome to the HEART wiki!
+
 Here are a few useful links (some are to pages here, some are to external google files) to get to know the project better! Feel free to look around... 
 
 ## Project Information + Design 
